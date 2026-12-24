@@ -13,9 +13,11 @@ I’m a software engineer in Metro Manila, Philippines. I build web and mobile a
 
 **[davebanguilan.dev](https://davebanguilan.dev)** · [hey@davebanguilan.dev](mailto:hey@davebanguilan.dev) · [LinkedIn](https://ph.linkedin.com/in/davebanguilan)
 
-## elifive.fyi
+## [elifive.fyi](https://elifive.fyi/)
 
-What I’m building now. Elifive turns your question into a simple explanation and a short animated video, with voice and captions. It’s in progress, and I’m the founder and only developer.
+What I’m building now. elifive turns your question into a simple explanation and a short animated video, with voice and captions. I’m the founder and only developer.
+
+It launches in March 2027. **[Join the waitlist](https://elifive.fyi/)**
 
 ## smorflabs
 
