@@ -1,10 +1,10 @@
 <p>
 <a href="https://davebanguilan.dev">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="banner/phone-still.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="banner/wide-still.png">
-    <source media="(max-width: 600px)" srcset="banner/phone.webp">
-    <img src="banner/wide.webp" width="100%" alt="Dots that form the name Dave Banguilan, then the words builds with AI, then the smorflabs logo">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/davebanguilan/davebanguilan/master/banner/phone-still.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/davebanguilan/davebanguilan/master/banner/wide-still.png">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/davebanguilan/davebanguilan/master/banner/phone.webp">
+    <img src="https://raw.githubusercontent.com/davebanguilan/davebanguilan/master/banner/wide.webp" width="100%" alt="Dots that form the name Dave Banguilan, then the words builds with AI, then the smorflabs logo">
   </picture>
 </a>
 </p>
@@ -19,7 +19,7 @@ What I’m building now. Elifive turns your question into a simple explanation a
 
 ## smorflabs
 
-<a href="https://github.com/SmorfLabs"><img src="banner/smorflabs.png" width="140" alt="smorflabs"></a>
+<a href="https://github.com/SmorfLabs"><img src="https://raw.githubusercontent.com/davebanguilan/davebanguilan/master/banner/smorflabs.png" width="140" alt="smorflabs"></a>
 
 The organization I created: [github.com/SmorfLabs](https://github.com/SmorfLabs)
 
